@@ -105,5 +105,7 @@ body {
 
     .features {
         grid-template-columns: 1fr; /* Collapse to single column */
+
+        
     }
 }
